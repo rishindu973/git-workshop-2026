@@ -43,7 +43,7 @@ function register(username, password) {
  * Attempt to log in with username and password.
  *
  * @param {string} username - Registered username
- * @param {int} password - Password to verify
+ * @param {string} password - Password to verify
  * @returns {{ success: boolean, message: string }}
  */
 function login(username, password) {
